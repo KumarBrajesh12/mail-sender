@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (CRITICAL: Do not push your .env file containing your app password!)
+.env
+
+# Optional: Ignore the HR excel file so you don't accidentally leak HR email addresses online
+hr.xlsx
+
+# Mac OS
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

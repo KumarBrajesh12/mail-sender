@@ -1,0 +1,16 @@
+{
+  "name": "mail-to-companies",
+  "version": "1.0.0",
+  "description": "Automated job application email sender",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "send:mails": "node index.js",
+    "send:analysis": "node analysis.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13",
+    "xlsx": "^0.18.5"
+  }
+}
